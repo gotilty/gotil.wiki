@@ -10,7 +10,7 @@
 * Find() ☑
 * FindLast() ☑
 * GroupBy() ☑
-* Includes()
+* Includes() ☑
 * Map() ☑
 * OrderBy()
 * Reduce()
