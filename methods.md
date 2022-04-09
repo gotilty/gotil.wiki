@@ -42,8 +42,6 @@
 * ToUint64() ☑
 * ToFloat32() ☑
 * ToFloat64() ☑
-* ToLength()
-* ToNumber()
 * ToString() ☑
 
 #   >> Operator
