@@ -53,7 +53,7 @@
 * IsNotAssigned() ☑
 * IsArray() ☑
 * IsSlice() ☑
-* IsByteArray()
+* IsByteArray() ☑
 * IsBool() ☑
 * IsEmpty()
 * IsNil() 
