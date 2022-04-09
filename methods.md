@@ -66,6 +66,7 @@
 * IsMap() ☑
 * IsNumber() ☑
 * IsFloat() ☑
-* IsObject()
+* IsStruct()
+* IsInterface()
 * IsRegExp()
 * IsString() ☑
