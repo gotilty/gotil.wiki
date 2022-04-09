@@ -68,5 +68,4 @@
 * IsFloat() ☑
 * IsObject()
 * IsRegExp()
-* IsSafeInteger()
 * IsString() ☑
