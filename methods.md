@@ -55,8 +55,8 @@
 * IsSlice() ☑
 * IsByteArray() ☑
 * IsBool() ☑
-* IsEmpty()
-* IsNil() 
+* IsEmpty() ☑
+* IsNil() ☑
 * IsEqual() ☑
 * IsStruct() ☑
 * IsPointer() ☑
