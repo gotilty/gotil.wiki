@@ -14,7 +14,7 @@
 * Map() ☑
 * Reduce() ☑
 * Shuffle() ☑
-* Size()
+* Size() ☑
 * Some()
 * SortBy() ☑
 
