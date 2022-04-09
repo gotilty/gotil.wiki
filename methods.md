@@ -12,7 +12,7 @@
 * GroupBy() ☑
 * Includes() ☑
 * Map() ☑
-* Reduce()
+* Reduce() ☑
 * Shuffle() ☑
 * Size()
 * Some()
@@ -40,11 +40,10 @@
 * ToUint16()☑
 * ToUint32() ☑
 * ToUint64() ☑
-* ToFloat32()
-* ToFloat64()
+* ToFloat32() ☑
+* ToFloat64() ☑
 * ToLength()
 * ToNumber()
-* ToSafeInteger()
 * ToString() ☑
 
 #   >> Operator
