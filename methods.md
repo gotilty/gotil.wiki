@@ -53,10 +53,10 @@
 * IsNotAssigned() ☑
 * IsArray() ☑
 * IsSlice() ☑
-* IsArrayBuffer()
+* IsByteArray()
 * IsBool() ☑
-* IsBuffer()
-* IsEmpty() 
+* IsEmpty()
+* IsNil() 
 * IsEqual() ☑
 * IsStruct() ☑
 * IsPointer() ☑
@@ -64,8 +64,6 @@
 * IsFunction() ☑
 * IsInteger() ☑
 * IsMap() ☑
-* IsNil() 
-* IsNull() 
 * IsNumber() ☑
 * IsFloat() ☑
 * IsObject()
