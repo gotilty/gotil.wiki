@@ -67,5 +67,4 @@
 * IsNumber() ☑
 * IsFloat() ☑
 * IsStruct() ☑
-* IsRegExp()
 * IsString() ☑
