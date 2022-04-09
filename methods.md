@@ -12,7 +12,6 @@
 * GroupBy() ☑
 * Includes() ☑
 * Map() ☑
-* OrderBy()
 * Reduce()
 * Shuffle() ☑
 * Size()
