@@ -30,14 +30,14 @@
 #   >> Converter
 
 * ToArray()
-* ToInt()
-* ToInt8()
-* ToInt16()
+* ToInt()☑
+* ToInt8()☑
+* ToInt16()☑
 * ToInt32() ☑
 * ToInt64() ☑
-* ToUint()
-* ToUint8()
-* ToUint16()
+* ToUint()☑
+* ToUint8()☑
+* ToUint16()☑
 * ToUint32() ☑
 * ToUint64() ☑
 * ToFloat32()
